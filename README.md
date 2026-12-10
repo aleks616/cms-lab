@@ -1,28 +1,26 @@
 Projekt 1/4 na cms
-Użycie ai: naprawa błędów docker compose
+Użycie ai: naprawa błędów docker compose. grafiki robione w paincie.
 
-Crusty Crab - koncepcja fikcyjnej firmy
+koncepcja fikcyjnej firmy
 
-To projekt koncepcyjny niezależnej restauracji, niepowiązanej z serialem „SpongeBob Kanciastoporty” ani jego właścicielami praw.
+Nazwa: Incognito
+Branża: gastronomia - elegancka restauracja
+Oferta: Różne menu degustacyjne, imprezy okolicznościowe. Na stronie można sprawdzić menu, godziny otwarcia i lokalizację oraz zarezerwować stolik.
+Grupa docelowa: rodziny, pary.
 
-Nazwa: Crusty Crab
-Branża: gastronomia - restauracja szybkiej obsługi
-Oferta: burgery z krabem i rybą, frytki, napoje oraz zestawy rodzinne. Dania są dostępne na miejscu i na wynos. Na stronie można sprawdzić menu, godziny otwarcia i lokalizację oraz zarezerwować stolik.
-Grupa docelowa: rodziny z dziećmi, młodzi dorośli i turyści szukający niezobowiązującego posiłku w morskim klimacie.
+Persona 1: Marta, 39 lat - lokalny mieszkaniec
 
-Persona 1: Marta, 36 lat - rodzic planujący rodzinny obiad
-
-Cel: znaleźć miejsce na szybki obiad z dziećmi i zarezerwować stolik.
-Problem: nie wie, czy w menu są dania dla dzieci ani jak długo trzeba czekać; chce szybko sprawdzić skład dań.
-Urządzenie: smartfon.
-Oczekiwana akcja (CTA): „Zarezerwuj stolik”.
+Cel: znaleźć restauracje na komunię syna
+Problem: nie wie, czy w menu są dania dla dzieci i czy są jeszcze dostępne terminy na konkretny dzień.
+Urządzenie: laptop dotykowy.
+Oczekiwana akcja (CTA): "Zarezerwuj stolik".
 
 Persona 2: Kuba, 24 lata - turysta zwiedzający miasto
 
-Cel: znaleźć ciekawy lokal i wybrać szybki posiłek.
+Cel: znaleźć ciekawy lokal.
 Problem: chce szybko sprawdzić menu, ceny i godziny otwarcia.
 Urządzenie: smartfon.
-Oczekiwana akcja (CTA): „Zobacz menu i ceny”.
+Oczekiwana akcja (CTA): "Zobacz menu i ceny".
 
 Mapa strony
 
@@ -41,5 +39,5 @@ Strona główna
 └── Polityka prywatności
 
 Dlaczego WordPress, a nie Wix, Shopify lub Drupal?
-
-WordPress działa na 40,2% wszystkich stron internetowych i ma 58,7% udziału wśród stron korzystających z systemu CMS. WordPress pasuje do potrzeb restauracji, bo pozwoli wygodnie aktualizować menu, godziny i informacje o lokalu bez wdrażania rozbudowanego sklepu internetowego. Shopify jest rozwiązaniem e-commerce, a Drupal byłby dużo bardziej rozbudowany niż wymaga tego zakres projektu.
+WordPress działa na 40,2% wszystkich stron internetowych i ma 58,7% udziału wśród stron korzystających z systemu CMS. WordPress pasuje do potrzeb restauracji, bo pozwoli wygodnie aktualizować menu, godziny i informacje o lokalu bez wdrażania rozbudowanego sklepu internetowego. 
+Shopify jest rozwiązaniem e-commerce, a Drupal byłby dużo bardziej rozbudowany niż wymaga tego zakres projektu.
